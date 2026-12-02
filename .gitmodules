@@ -5,5 +5,5 @@
 [submodule "withinr"]
 	path = withinr
 	url = https://github.com/py-econometrics/within
-	branch = r-bindings
+	branch = r-bindings-new
 	subdir = withinr
